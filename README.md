@@ -10,6 +10,8 @@ A designer checking a layer change used to have to switch tools and reload files
 
 These are actual renderer exports from a test build with scripted input and a fixed output destination. [Top view](images/top.png) · [Drag and zoom](images/drag.png) · [Validation details](TESTS.md)
 
+[Download the Bridge walkthrough (MP4)](https://github.com/naclotargaryen/GDS3D-Workflow/releases/download/v0.8/Bridge-Demo.mp4) · [Windows package](https://github.com/naclotargaryen/GDS3D-Workflow/releases/download/v0.8/Bridge-Windows.zip)
+
 ## Try the Windows demo
 
 1. Download [Bridge-Windows.zip](https://github.com/naclotargaryen/GDS3D-Workflow/releases/tag/v0.8) and extract the full archive to a writable directory. Use 64-bit Windows with Windows PowerShell, an OpenGL driver and a separate [KLayout installation](https://www.klayout.de/). Source checkout users should build first.
@@ -53,4 +55,5 @@ From a Windows command prompt with VS 2019 Build Tools (C++ x64, v142) and Windo
     powershell -NoProfile -ExecutionPolicy RemoteSigned -File check.ps1 -Editor "C:\Program Files\KLayout\klayout_app.exe"
 
 Adjust the editor path for your machine. The source tree intentionally excludes built binaries. See [third-party notices](NOTICES.md) and [GPL v2](LICENSE).
+
 
