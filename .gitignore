@@ -1,0 +1,12 @@
+*.exe
+*.pdb
+*.obj
+orbit-build/
+orbit-obj/
+klayout-path.txt
+*.gds.*
+*.log
+*.zip
+.vs/
+*.user
+*.tga

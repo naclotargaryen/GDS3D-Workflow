@@ -1,0 +1,47 @@
+LayerStart: Substrate
+Layer: 255
+Height: -2
+Thickness: 2
+Red: 0
+Green: 0
+Blue: 0
+Filter: 0
+Metal: 0
+Show: 0
+LayerEnd
+
+LayerStart: Base
+Layer: 1
+Height: 0
+Thickness: 4
+Red: 0.09
+Green: 0.25
+Blue: 0.43
+Filter: 0
+Metal: 0
+Show: 1
+LayerEnd
+
+LayerStart: Traces
+Layer: 2
+Height: 4
+Thickness: 4
+Red: 0.12
+Green: 0.82
+Blue: 0.72
+Filter: 0
+Metal: 0
+Show: 1
+LayerEnd
+
+LayerStart: Pads
+Layer: 3
+Height: 8
+Thickness: 6
+Red: 1
+Green: 0.58
+Blue: 0.12
+Filter: 0
+Metal: 0
+Show: 1
+LayerEnd
